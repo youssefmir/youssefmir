@@ -76,6 +76,17 @@ Follow a wheat farmer and a baker as they agree on a price for a future harvest.
 
 [Explore Notionnel ↗](https://notionnel.vercel.app/) &nbsp; · &nbsp; [View the code](https://github.com/youssefmir/notionnel)
 
+#### 06 — Gem Lab
+**Testing whether an AI assistant can support its answers with evidence.**
+
+A continuation of the Cloud Run GPU hackathon prototype: **six synthetic scenarios** test source use, abstention, prompt injection resistance, document versions, arithmetic and structured output. Compare two prompt strategies, inspect the checks and export a session as JSON or CSV.
+
+Prepared examples and pasted answers are available in the hosted demo. Live Gemma calls are integrated, but provider access is currently unavailable. Examples are excluded from model performance statistics. **16 automated tests** cover the evaluation logic and API; this small lab is not a general benchmark of model reliability.
+
+`AI evaluation` · `Gemma` · `Google ADK` · `Ollama` · `JavaScript` · `Vercel`
+
+[Open Gem Lab ↗](https://gem-eval-lab.vercel.app/) · [Method and limitations](https://gem-eval-lab.vercel.app/#method)
+
 <details>
 <summary><strong>More work — data engineering, modeling and statistics</strong></summary>
 
