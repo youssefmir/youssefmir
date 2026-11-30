@@ -87,6 +87,15 @@ Prepared examples and pasted answers are available in the hosted demo. Live Gemm
 
 [Open Gem Lab ↗](https://gem-eval-lab.vercel.app/) · [Method and limitations](https://gem-eval-lab.vercel.app/#method)
 
+#### 07 — Lucide
+**At-home health checks guided by an interactive 3D body.**
+
+A team prototype built with Nassim Arifette at AI Health Hack #2 (Alan × Qovery × AWS). Try a hearing or vision check, or use a room photo to spot things you might trip over at home.
+
+`React` · `TypeScript` · `Three.js` · `Computer vision`
+
+[Try Lucide ↗](https://lucide-youssefmir.vercel.app/) · [View the code](https://github.com/youssefmir/lucide) · [Portfolio](https://youssefmir.github.io/#lucide)
+
 <details>
 <summary><strong>More work — data engineering, modeling and statistics</strong></summary>
 
