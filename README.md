@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://youssefmir.github.io/"><img src="assets/contact-portfolio.svg" alt="Portfolio" height="56"></a>
   <a href="https://www.linkedin.com/in/youssefmir/"><img src="assets/contact-linkedin.svg" alt="LinkedIn" height="56"></a>
-  <a href="https://x.com/yussefmir"><img src="assets/contact-x.svg" alt="X / Twitter" height="56"></a>
+  <a href="https://x.com/youssef__mir"><img src="assets/contact-x.svg" alt="X / Twitter" height="56"></a>
   <a href="mailto:miryoussef16@gmail.com"><img src="assets/contact-email.svg" alt="Email: miryoussef16@gmail.com" height="56"></a>
 </p>
 
