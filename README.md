@@ -13,7 +13,7 @@
 
 ### From data to financial decisions
 
-I work in **Artificial Intelligence Solutions at BNP Paribas** and hold a **Master’s degree in MIAGE from Paris-Saclay University**. My work connects business and IT/Data teams through requirements analysis, Python, SQL, AI tools and reporting.
+I’m an **AI Business Analyst at BNP Paribas** and hold a **Master’s degree in MIAGE from Paris-Saclay University**. My work connects business and IT/Data teams through requirements analysis, Python, SQL, AI tools and reporting.
 
 My personal projects focus on **quantitative finance**: time series, systematic strategies, risk measurement and model evaluation. I am as interested in what a model can tell us as in the limits of its results.
 
